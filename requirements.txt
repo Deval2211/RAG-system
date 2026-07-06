@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+chromadb
+sentence-transformers
+groq
+pypdf2
+python-dotenv
+streamlit
+requests
